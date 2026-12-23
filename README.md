@@ -7,8 +7,8 @@ The launch happens on a Launch Pad, powered by a GregTech energy hatch.
 
 | Item | Amount |
 |---|---|
-| Satellite Launch Pad | 1 |
-| Launch Platform block | 119 |
+| Satellite Launch Pad Controller| 1 |
+| Blast-proof Concrete | 119 |
 | HV Energy Hatch | 1 |
 | Heat Resistant Plating | 114 |
 | Surveillance Satellite | 1 |
@@ -29,7 +29,7 @@ P P P P P P P P P P P
 P P P P P P P P P P P
 P P P P P P P P P P P
 P P P P P L P P P P H     L = Launch Pad
-P P P P P P P P P P P     P = Launch Platform block
+P P P P P P P P P P P     P = Blast-Proof Concrete
 P P P P P P P P P P P     H = HV Energy Hatch (can be anywhere on the square)
 P P P P P P P P P P P
 P P P P P P P P P P P
