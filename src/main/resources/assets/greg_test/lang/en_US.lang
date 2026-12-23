@@ -1,0 +1,11 @@
+item.gregTestItem.name= Thou's test item 
+tile.gregTestBlock.name= Satellite Dish Controller
+tile.sattelitecasingBlock.name= Satellite Casing
+tile.satelliteComponent.name= Satellite Feedhorn
+tile.satelliteDishPanel.name= Satellite Dish Panel
+itemGroup.greg_test= EITS
+item.TitanitePlate.name= Titanite Plate
+item.surveillanceSatellite.name=Surveillance Satellite
+tile.launchPad.name=Satellite Launch Pad
+tile.LaunchPadBlock.name= Blast-proof Concrete
+tile.heatResistantPlating.name=Heat Resistant Plating

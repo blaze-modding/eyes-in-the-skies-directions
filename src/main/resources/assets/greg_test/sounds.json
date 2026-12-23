@@ -1,0 +1,10 @@
+{
+  "rocket_ignition": {
+    "category": "neutral",
+    "sounds": ["rocket_ignition"]
+  },
+  "rocket_rumble": {
+    "category": "neutral",
+    "sounds": ["rocket_rumble"]
+  }
+}
